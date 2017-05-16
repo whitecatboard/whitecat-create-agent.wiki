@@ -10,7 +10,9 @@
 
    For now, the installer is not signed, so you will receive this warning:
 
-   Click Open for continue with the installation.
+   ![](http://git.whitecatboard.org/win-install-0.png)
+
+   Click for continue with the installation.
    
 1. Enter your credentials
 
