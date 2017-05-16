@@ -2,15 +2,11 @@
 
    [http://downloads.whitecatboard.org/agent/createagent-windows.exe](http://downloads.whitecatboard.org/agent/createagent-windows.exe)
 
-1. Unzip
-
-   If you download the installer in Google Chrome, a toolbar is displayed at the bottom of the screen listing the file. Simply click for unzip.
-
-   ![](http://git.whitecatboard.org/win-install-0.png)
-
 1. Run the installer
 
-   For run the installer select the createagent-osx file, do a right-click, and select the "Open" option in the menu.
+   If you download the installer in Google Chrome, a toolbar is displayed at the bottom of the screen listing the file. Simply click for run the installer.
+
+   ![](http://git.whitecatboard.org/win-install-0.png)
 
    For now, the installer is not signed, so you will receive this warning:
 
