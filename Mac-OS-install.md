@@ -12,4 +12,6 @@
 
    ![](http://git.whitecatboard.org/osx-install-0-1.png)
 
+   For run the installer select the createagent-osx file, do a right-click, and select the "Open" option in the menu.
+
    
