@@ -10,35 +10,36 @@
 
 1. Run the installer
 
-   For run the installer select the createagent-osx file, do a right-click, and select the "Open" option in the menu.
+   Open a terminal, and go to the Downloads folder:
 
-   For now, the installer is not signed, so you will receive this warning:
+   ```lua
+   cd Downloads
+   ```
 
-   Click Open for continue with the installation.
-   
-1. Enter your credentials
+   Assign execution rights to the createagent-linux-x64.run file and run with sudo:
 
-   The installer need to install some files in the system area, such as the scripts for launch the agent at boot time. Now enter your credentials: username and password, and click OK.
-
-   ![](http://git.whitecatboard.org/osx-install-3.png)
+   ```lua
+   chmod +x createagent-linux-x64.run
+   sudo ./createagent-linux-x64.run
+   ```   
 
 1. Next, next, and Finish
 
    Click Next:
 
-   ![](http://git.whitecatboard.org/win-install-2.png)
+   ![](http://git.whitecatboard.org/linux-install-2.png)
 
    Click Next:
 
-   ![](http://git.whitecatboard.org/win-install-3.png)
+   ![](http://git.whitecatboard.org/linux-install-3.png)
 
    Click Finish:
 
-   ![](http://git.whitecatboard.org/win-install-4.png)
+   ![](http://git.whitecatboard.org/linux-install-4.png)
 
 1. The White Create Agent is running now
 
    Once installed, The Whitecat Create Agent is running. In the system try, a Whitecat's icon appears, indicating that the agent is running:
 
-   ![](http://git.whitecatboard.org/win-install-5.png)
+   ![](http://git.whitecatboard.org/linux-install-5.png)
 
