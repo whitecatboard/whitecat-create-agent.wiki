@@ -5,4 +5,8 @@
 1. Unzip
 
    ![](http://git.whitecatboard.org/osx-install-0.png)
+
+   If you download the installer in Google Chrome, a toolbar is displayed at the bottom of the screen listing the file. Simply click on it for unzip.
+
+
    
