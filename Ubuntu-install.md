@@ -41,11 +41,13 @@
 
 1. Run The White Create Agent
 
-   On Linux, the agent is not started when installer finish. For start the agent manually click the Whitecat's shortcut in your desktop.
+   On Linux, the agent is not started when the installer finish. For start the agent manually click the Whitecat's shortcut in your desktop. 
 
    ![](http://git.whitecatboard.org/linux-install-4.png)
 
    In the system try, a Whitecat's icon appears, indicating that the agent is running:
 
    ![](http://git.whitecatboard.org/linux-install-5.png)
+
+   Don't worry about that, in the next computer's boot the agent will be started automatically.
 
