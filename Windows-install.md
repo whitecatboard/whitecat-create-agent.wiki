@@ -18,7 +18,7 @@
 
    The installer need to install some files in the system area, such as the scripts for launch the agent at boot time. Now enter your credentials: username and password, and click OK.
 
-   ![](http://git.whitecatboard.org/osx-install-0-2.png)
+   ![](http://git.whitecatboard.org/win-install-0-2.png)
 
 1. Next, next, and Finish
 
