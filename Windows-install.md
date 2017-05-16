@@ -6,6 +6,8 @@
 
    If you download the installer in Google Chrome, a toolbar is displayed at the bottom of the screen listing the file. Simply click for unzip.
 
+   ![](http://git.whitecatboard.org/osx-install-0.png)
+
 1. Run the installer
 
    For run the installer select the createagent-osx file, do a right-click, and select the "Open" option in the menu.
