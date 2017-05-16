@@ -23,13 +23,13 @@
    sudo ./createagent-linux-x64.run
    ```   
 
-1. Next, next, and Finish
+1. Forward, Forward, and Finish
 
-   Click Next:
+   Click Forward:
 
    ![](http://git.whitecatboard.org/linux-install-1.png)
 
-   Click Next:
+   Click Forward:
 
    ![](http://git.whitecatboard.org/linux-install-2.png)
 
