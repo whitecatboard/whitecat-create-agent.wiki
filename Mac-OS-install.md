@@ -42,6 +42,6 @@
 
 1. The White Create Agent is running now
 
-   Once installed The Whitecat Create Agent is running in the background.
+   Once installed, The Whitecat Create Agent is running. In the system try, a Whitecat's icon appears, indicating that the agent is running:
 
    ![](http://git.whitecatboard.org/osx-install-9.png)
