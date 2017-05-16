@@ -34,6 +34,7 @@
 
    Click Finish:
 
+   ![](http://git.whitecatboard.org/win-install-4.png)
 
 1. The White Create Agent is running now
 
