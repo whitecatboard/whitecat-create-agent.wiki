@@ -29,10 +29,13 @@
 1. Next, next, and Finish
 
    Click Next:
+
    ![](http://git.whitecatboard.org/osx-install-4.png)
 
    Click Next:
+
    ![](http://git.whitecatboard.org/osx-install-5.png)
 
    Click Finish:
+
    ![](http://git.whitecatboard.org/osx-install-6.png)
