@@ -29,3 +29,7 @@
 1. Next, next, and Finish
 
    ![](http://git.whitecatboard.org/osx-install-4.png)
+
+   ![](http://git.whitecatboard.org/osx-install-5.png)
+
+   ![](http://git.whitecatboard.org/osx-install-6.png)
