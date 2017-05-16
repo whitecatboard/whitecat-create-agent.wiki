@@ -37,9 +37,13 @@
 
    ![](http://git.whitecatboard.org/linux-install-3.png)
 
-1. The White Create Agent is running now
+1. Run The White Create Agent
 
-   Once installed, The Whitecat Create Agent is running. In the system try, a Whitecat's icon appears, indicating that the agent is running:
+   On Linux the agent is not started when installer finish. For start the agent manually click the Whitecat's shortcut in your desktop.
 
    ![](http://git.whitecatboard.org/linux-install-4.png)
+
+   In the system try, a Whitecat's icon appears, indicating that the agent is running:
+
+   ![](http://git.whitecatboard.org/linux-install-5.png)
 
