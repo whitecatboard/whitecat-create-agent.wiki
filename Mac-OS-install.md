@@ -24,4 +24,4 @@
 
    The installer need to install some files in the system area, such as the scripts for launch the agent at boot time. Now enter your credentials: user name and password, and click in the "OK" button.
 
-   ![](http://git.whitecatboard.org/osx-install-1.png)
+   ![](http://git.whitecatboard.org/osx-install-4.png)
