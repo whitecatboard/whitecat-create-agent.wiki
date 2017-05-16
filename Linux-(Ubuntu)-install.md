@@ -4,9 +4,11 @@
 
 1. Unzip
 
-   If you download the installer in Google Chrome, a toolbar is displayed at the bottom of the screen listing the file. Simply click for unzip.
+   If you download the installer in Google Chrome, a toolbar is displayed at the bottom of the screen listing the file. For now, the installer is not signed, so you will receive a warning.
 
    ![](http://git.whitecatboard.org/linux-install-0.png)
+
+   Click Keep for finish the download.
 
 1. Run the installer
 
