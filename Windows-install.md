@@ -1,6 +1,6 @@
 1. Download the installer
 
-   [http://downloads.whitecatboard.org/agent/windows.zip](http://downloads.whitecatboard.org/agent/createagent-windows.exe)
+   [http://downloads.whitecatboard.org/agent/createagent-windows.exe](http://downloads.whitecatboard.org/agent/createagent-windows.exe)
 
 1. Unzip
 
