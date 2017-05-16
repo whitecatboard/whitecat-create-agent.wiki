@@ -14,9 +14,9 @@
 
    Click More info, and then Run anyway, for continue with the installation.
    
-1. Enter your credentials
+1. Allow the installer to make changes to your computer
 
-   The installer need to install some files in the system area, such as the scripts for launch the agent at boot time. Now enter your credentials: username and password, and click OK.
+   The installer need to install some files in the system area, such as the scripts for launch the agent at boot time. Allow the installer to do that clicking Yes.
 
    ![](http://git.whitecatboard.org/win-install-0-2.png)
 
