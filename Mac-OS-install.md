@@ -44,4 +44,4 @@
 
    Once installed The Whitecat Create Agent is running in the background.
 
-   ![](http://git.whitecatboard.org/osx-install-7.png)
+   ![](http://git.whitecatboard.org/osx-install-8.png)
