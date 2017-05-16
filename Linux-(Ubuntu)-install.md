@@ -27,19 +27,19 @@
 
    Click Next:
 
-   ![](http://git.whitecatboard.org/linux-install-2.png)
+   ![](http://git.whitecatboard.org/linux-install-1.png)
 
    Click Next:
 
-   ![](http://git.whitecatboard.org/linux-install-3.png)
+   ![](http://git.whitecatboard.org/linux-install-2.png)
 
    Click Finish:
 
-   ![](http://git.whitecatboard.org/linux-install-4.png)
+   ![](http://git.whitecatboard.org/linux-install-3.png)
 
 1. The White Create Agent is running now
 
    Once installed, The Whitecat Create Agent is running. In the system try, a Whitecat's icon appears, indicating that the agent is running:
 
-   ![](http://git.whitecatboard.org/linux-install-5.png)
+   ![](http://git.whitecatboard.org/linux-install-4.png)
 
