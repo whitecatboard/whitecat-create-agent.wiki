@@ -10,7 +10,7 @@
 
    For now, the installer is not signed, so you will receive this warning:
 
-   ![](http://git.whitecatboard.org/win-install-0.png)
+   ![](http://git.whitecatboard.org/win-install-0-1.png)
 
    Click for continue with the installation.
    
