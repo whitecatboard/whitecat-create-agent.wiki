@@ -51,6 +51,6 @@
 
    Don't worry about that, in the next computer's boot the agent will be started automatically.
 
-1. Open The Whitecat IDE and start to create applications for Lua RTOS devices in an easy way.
+1. Open The Whitecat IDE and start to create [ESP32](https://espressif.com/en/products/hardware/esp32/overview) applications for Lua RTOS devices in an easy way.
 
    [https://ide.whitecatboard.org](https://ide.whitecatboard.org)
