@@ -39,3 +39,9 @@
    Click Finish:
 
    ![](http://git.whitecatboard.org/osx-install-6.png)
+
+1. The White Create Agent is running now
+
+   Once installed The Whitecat Create Agent is running in the background.
+
+   ![](http://git.whitecatboard.org/osx-install-7.png)
