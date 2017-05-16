@@ -12,7 +12,7 @@
 
    ![](http://git.whitecatboard.org/win-install-0-1.png)
 
-   Click for continue with the installation.
+   Click More info, and then Run anyway, for continue with the installation.
    
 1. Enter your credentials
 
