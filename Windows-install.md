@@ -4,19 +4,13 @@
 
 1. Unzip
 
-   ![](http://git.whitecatboard.org/osx-install-0.png)
-
    If you download the installer in Google Chrome, a toolbar is displayed at the bottom of the screen listing the file. Simply click for unzip.
 
 1. Run the installer
 
-   ![](http://git.whitecatboard.org/win-install-1.png)
-
    For run the installer select the createagent-osx file, do a right-click, and select the "Open" option in the menu.
 
    For now, the installer is not signed, so you will receive this warning:
-
-   ![](http://git.whitecatboard.org/osx-install-0-2.png)
 
    Click Open for continue with the installation.
    
@@ -30,18 +24,11 @@
 
    Click Next:
 
-   ![](http://git.whitecatboard.org/osx-install-4.png)
-
    Click Next:
 
-   ![](http://git.whitecatboard.org/osx-install-5.png)
-
    Click Finish:
-
-   ![](http://git.whitecatboard.org/osx-install-6.png)
 
 1. The White Create Agent is running now
 
    Once installed, The Whitecat Create Agent is running. In the system try, a Whitecat's icon appears, indicating that the agent is running:
 
-   ![](http://git.whitecatboard.org/osx-install-9.png)
