@@ -6,7 +6,7 @@
 
    ![](http://git.whitecatboard.org/osx-install-0.png)
 
-   If you download the installer in Google Chrome, a toolbar is displayed at the bottom of the screen listing the file. Simply click on it for unzip.
+   If you download the installer in Google Chrome, a toolbar is displayed at the bottom of the screen listing the file. Simply click for unzip.
 
 1. Run the installer
 
@@ -18,18 +18,21 @@
 
    ![](http://git.whitecatboard.org/osx-install-0-2.png)
 
-   Click on the "Open" button for continue with the installation.
+   Click Open for continue with the installation.
    
 1. Enter your credentials
 
-   The installer need to install some files in the system area, such as the scripts for launch the agent at boot time. Now enter your credentials: username and password, and click in the "OK" button.
+   The installer need to install some files in the system area, such as the scripts for launch the agent at boot time. Now enter your credentials: username and password, and click OK.
 
    ![](http://git.whitecatboard.org/osx-install-3.png)
 
 1. Next, next, and Finish
 
+   Click Next:
    ![](http://git.whitecatboard.org/osx-install-4.png)
 
+   Click Next:
    ![](http://git.whitecatboard.org/osx-install-5.png)
 
+   Click Finish:
    ![](http://git.whitecatboard.org/osx-install-6.png)
