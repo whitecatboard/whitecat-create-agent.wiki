@@ -14,4 +14,9 @@
 
    For run the installer select the createagent-osx file, do a right-click, and select the "Open" option in the menu.
 
+   For now, the installer is not signed, so you will receive this warning:
+
+   ![](http://git.whitecatboard.org/osx-install-0-2.png)
+
+   Click on the "Open" button for continue with the installation.
    
