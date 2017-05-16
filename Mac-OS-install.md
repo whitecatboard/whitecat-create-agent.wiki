@@ -45,3 +45,7 @@
    Once installed, The Whitecat Create Agent is running. In the system try, a Whitecat's icon appears, indicating that the agent is running:
 
    ![](http://git.whitecatboard.org/osx-install-9.png)
+
+1. Open The Whitecat IDE and start to create [ESP32](https://espressif.com/en/products/hardware/esp32/overview) applications for Lua RTOS devices in an easy way.
+
+   [https://ide.whitecatboard.org](https://ide.whitecatboard.org)
