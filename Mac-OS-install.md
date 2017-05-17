@@ -14,7 +14,7 @@
 
    ![](http://git.whitecatboard.org/osx-install-0-1.png)
 
-   For run the installer select the createagent-osx file, do a right-click, and select the "Open" option in the menu.
+   For run the installer select the createagent-osx file, do a right-click, and click Open in the menu.
 
    For now, the installer is not signed, so you will receive this warning:
 
@@ -44,7 +44,7 @@
 
 1. The White Create Agent is running now
 
-   Once installed, The Whitecat Create Agent is running. In the system try, a Whitecat's icon appears, indicating that the agent is running:
+   Once installed, The Whitecat Create Agent is running. In the system try, the Whitecat's icon appears, indicating that the agent is running:
 
    ![](http://git.whitecatboard.org/osx-install-9.png)
 
