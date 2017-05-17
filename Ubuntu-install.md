@@ -47,7 +47,7 @@
 
    ![](http://git.whitecatboard.org/linux-install-4.png)
 
-   In the system try, a Whitecat's icon appears, indicating that the agent is running:
+   In the system try, the Whitecat's icon appears, indicating that the agent is running:
 
    ![](http://git.whitecatboard.org/linux-install-5.png)
 
