@@ -18,7 +18,7 @@
    
 1. Allow the installer to make changes to your computer
 
-   The installer need to install some files in the system area, such as the scripts for launch the agent at boot time. Allow the installer to do that clicking Yes.
+   The installer need to install some files in the system area, such as the scripts for launch the agent at boot time. Click Yes for continue.
 
    ![](http://git.whitecatboard.org/win-install-0-2.png)
 
@@ -38,7 +38,7 @@
 
 1. The White Create Agent is running now
 
-   Once installed, The Whitecat Create Agent is running. In the system try, a Whitecat's icon appears, indicating that the agent is running:
+   Once installed, The Whitecat Create Agent is running. In the system try, the Whitecat's icon appears, indicating that the agent is running:
 
    ![](http://git.whitecatboard.org/win-install-5.png)
 
