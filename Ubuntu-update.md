@@ -1,5 +1,13 @@
 # Ubuntu update
 
+1. Open a terminal
+
+   And type:
+
+   ```lua
+   sudo killall wccagent
+   ```
+
 1. Download the installer
 
    [http://downloads.whitecatboard.org/agent/createagent-linux-x64.run](http://downloads.whitecatboard.org/agent/createagent-linux-x64.run)
