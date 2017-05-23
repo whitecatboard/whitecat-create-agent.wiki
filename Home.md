@@ -22,6 +22,12 @@ Please note you need probably to download and install drivers for your board's U
 * [Mac OS](https://github.com/whitecatboard/whitecat-create-agent/wiki/Mac-OS-install)
 * [Windows](https://github.com/whitecatboard/whitecat-create-agent/wiki/Windows-install)
 
+# How to update
+
+* [Ubuntu](https://github.com/whitecatboard/whitecat-create-agent/wiki/Ubuntu-update)
+* [Mac OS](https://github.com/whitecatboard/whitecat-create-agent/wiki/Mac-OS-update)
+* [Windows](https://github.com/whitecatboard/whitecat-create-agent/wiki/Windows-update)
+
 # Compatibility Notes
 
 The Whitecat Create Agent is available for Ubuntu (64 bits), Mac OS (64 bits) and Windows (64 bits). 32 bits support is not planned, because you can install Ubuntu 64 bits without any cost for you.
