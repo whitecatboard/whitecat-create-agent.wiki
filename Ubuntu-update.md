@@ -1,8 +1,6 @@
 # Ubuntu update
 
-1. Open a terminal
-
-   And type:
+1. Open a terminal and kill the agent
 
    ```lua
    sudo killall wccagent
