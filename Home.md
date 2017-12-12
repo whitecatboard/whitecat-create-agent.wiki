@@ -21,6 +21,7 @@ Please note you need probably to download and install drivers for your board's U
    ```lua
    $ sudo usermod -a -G dialout $USER
    ```    
+
 # How to install
 
 * [Ubuntu](https://github.com/whitecatboard/whitecat-create-agent/wiki/Ubuntu-install)
