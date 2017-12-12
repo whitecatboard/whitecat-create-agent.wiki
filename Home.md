@@ -18,10 +18,8 @@ Please note you need probably to download and install drivers for your board's U
 
 For Linux, the currently logged user should have read and write access the sUSB-TO-SERIAL device. On most Linux distributions, this is done by adding the user to dialout group with the following command:
 
-```lua
 $ sudo usermod -a -G dialout $USER
-```    
-
+ 
 # How to install
 
 * [Ubuntu](https://github.com/whitecatboard/whitecat-create-agent/wiki/Ubuntu-install)
