@@ -1,6 +1,6 @@
 # Windows update
 
-1. Download the installer
+1. Download the installer, same for both Windows 32 and 64 bits
 
    [http://downloads.whitecatboard.org/agent/createagent-windows.exe](http://downloads.whitecatboard.org/agent/createagent-windows.exe)
 
